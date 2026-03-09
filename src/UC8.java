@@ -7,7 +7,7 @@ import java.util.HashMap;
  * * @author Developer
  * @version 8.0
  */
-public class OOPSBannerApp {
+public class UC8 {
 
     public static void main(String[] args) {
         // 1. Initialize the character map

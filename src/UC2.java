@@ -1,4 +1,4 @@
-public class OOPSBannerApp {
+public class UC2 {
     public static void main(String[] args) {
         // Print top row: full horizontal bars for 'O', 'O', 'P', 'S'
         System.out.println("***" + " " + "***" + " " + "***" + " " + "***");
